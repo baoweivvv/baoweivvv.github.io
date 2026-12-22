@@ -11,10 +11,9 @@ Personal academic homepage for **Wei Bao (鲍威)**, Postdoctoral Researcher at 
 - `index.html`: biography, news, publications, projects, education, grants, and contact information
 - `styles.css`: minimal responsive layout
 - `script.js`: publication filters
-- `assets/Wei-Bao-CV.pdf`: public CV without a phone number
-- `assets/papers/Hyper_DETR.pdf`: author manuscript
+- `assets/favicon.svg`: site icon
 
-Published papers link to their official DOI or arXiv pages.
+Published papers link to their official DOI or arXiv pages. The homepage also links to [Google Scholar](https://scholar.google.com/citations?user=QtObKV8AAAAJ&hl=zh-CN).
 
 ## Deployment
 
