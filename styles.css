@@ -66,7 +66,6 @@ h3 { line-height: 1.45; }
 .authors { margin-bottom: 3px; font-size: 14px; }
 .authors strong { font-weight: 700; }
 .authors sup { font-size: 10px; }
-.author-roles { margin-bottom: 4px; color: var(--muted); font-size: 12px; }
 .publication-venue { margin-bottom: 8px; color: var(--muted); font-size: 14px; font-style: italic; }
 .publication-summary { margin-bottom: 8px; color: #4c555c; font-size: 14px; }
 .publication-links { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
