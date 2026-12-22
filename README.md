@@ -8,7 +8,7 @@ Personal academic homepage for **Wei Bao (鲍威)**, Postdoctoral Researcher at 
 
 ## Structure
 
-- `index.html`: biography, news, publications, projects, education, grants, and contact information
+- `index.html`: biography, news, publications, education, grants, and contact information
 - `styles.css`: minimal responsive layout
 - `script.js`: publication filters
 - `assets/favicon.svg`: site icon
