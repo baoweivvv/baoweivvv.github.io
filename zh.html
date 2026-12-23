@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="鲍威的个人学术主页。清华大学软件学院博士后，研究方向为多模态视觉感知、事件视觉与超图计算。">
+  <meta name="author" content="鲍威">
+  <meta property="og:title" content="鲍威 | 个人学术主页">
+  <meta property="og:description" content="多模态视觉感知 · 事件视觉 · 超图计算">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baoweivvv.github.io/">
+  <title>鲍威 | 清华大学</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script src="script.js?v=5" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="site-name" href="#about">鲍威</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">首页</a>
+        <a href="#news">动态</a>
+        <a href="#publications">论文</a>
+        <a href="#education">教育经历</a>
+        <a href="#contact">联系方式</a>
+        <a href="index.html" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section about-section" id="about">
+      <h1>鲍威 <span class="chinese-name" lang="en">Wei Bao</span></h1>
+      <p class="affiliation">清华大学软件学院博士后</p>
+      <p>
+        我是<a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">清华大学软件学院</a>博士后，合作导师为高跃教授，是
+        <a href="https://www.moon-lab.tech/" target="_blank" rel="noopener">iMoon-Lab</a> 成员。2025 年于北京理工大学获得博士学位。
+      </p>
+      <p>
+        研究方向包括计算机视觉、事件视觉、多模态学习与高阶关系建模。欢迎通过
+        <a href="mailto:baoweivvv@gmail.com">baoweivvv@gmail.com</a> 与我联系。
+      </p>
+      <div class="contact-links">
+        <a href="mailto:baoweivvv@gmail.com">邮箱</a><span>/</span>
+        <a href="https://scholar.google.com/citations?user=QtObKV8AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a><span>/</span>
+        <a href="https://github.com/baoweivvv" target="_blank" rel="noopener">GitHub</a><span>/</span>
+        <a href="https://www.moon-lab.tech/" target="_blank" rel="noopener">iMoon-Lab</a>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <h2>研究方向</h2>
+      <ul class="research-topics">
+        <li><strong>多模态视觉感知：</strong>跨模态表征学习、特征融合与知识迁移。</li>
+        <li><strong>事件视觉：</strong>目标检测、开放词汇识别与事件表征学习。</li>
+        <li><strong>超图计算：</strong>面向视觉推理与医学影像分析的高阶关系建模。</li>
+      </ul>
+    </section>
+
+    <section class="section" id="news">
+      <h2>近期动态</h2>
+      <ul class="news-list">
+        <li><time datetime="2026-12">2026.12</time><p><strong>Hyper-RED</strong> 被 <em>AAAI 2027</em> 接收。</p></li>
+        <li><time datetime="2026-09">2026.09</time><p><strong>OV-EvDet</strong> 在 <em>International Journal of Computer Vision</em> 在线发表。</p></li>
+        <li><time datetime="2026-08">2026.08</time><p><strong>ProSH-Net</strong> 在 <em>Medical Image Analysis</em> 在线发表（2027 年卷）。</p></li>
+        <li><time datetime="2026-07">2026.07</time><p><strong>M<sup>2</sup>C-EvDet</strong> 在 <em>IEEE Transactions on Multimedia</em> 发表。</p></li>
+        <li><time datetime="2026-07">2026.07</time><p><strong>S2HGAL</strong> 在 <em>IEEE ICME 2026</em> 发表。</p></li>
+        <li><time datetime="2026-06">2026.06</time><p><strong>HIRNet</strong> 在 <em>ACM ICMR 2026</em> 发表。</p></li>
+        <li><time datetime="2026-02">2026.02</time><p>我们的<strong>事件面部表情识别</strong>论文在 <em>Pattern Recognition</em> 在线发表。</p></li>
+      </ul>
+    </section>
+
+    <section class="section" id="publications">
+      <h2>论文列表</h2>
+      <div class="filters" role="group" aria-label="论文分类筛选">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-button" type="button" data-filter="journal" aria-pressed="false">期刊</button>
+        <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">会议</button>
+      </div>
+      <p class="publication-count muted" aria-live="polite">显示 12 篇论文。</p>
+      <div class="publication-list">
+        <article class="publication" data-type="conference">
+          <div class="publication-topline"><span class="venue">AAAI 2027</span><span class="publication-type">会议</span></div>
+          <h3>Hyper-RED: Scalable Event Pre-training via Semantic Hypergraph Distillation</h3>
+          <p class="authors">Meisen Wang, Zhiqiang Tian<sup>†</sup>, <strong>Wei Bao<sup>†</sup></strong>, Chengjie Wang, Shaoyi Du, and Siqi Li</p>
+          <p class="publication-venue">AAAI Conference on Artificial Intelligence, 2027 · Accepted December 2026</p>
+          <p class="publication-summary">一种可扩展的图像到事件预训练框架，在保留模态特有表征的同时传递高阶语义结构。</p>
+          <div class="publication-links"><a href="https://arxiv.org/abs/2609.16811" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/meisenwang/Hyper-RED" target="_blank" rel="noopener">Code</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Wang2027HyperRED,
+  title     = {Hyper-RED: Scalable Event Pre-training via Semantic Hypergraph Distillation},
+  author    = {Wang, Meisen and Tian, Zhiqiang and Bao, Wei and Wang, Chengjie and Du, Shaoyi and Li, Siqi},
+  booktitle = {AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  eprint    = {2609.16811},
+  archivePrefix = {arXiv}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">IJCV 2026</span><span class="publication-type">期刊</span></div>
+          <h3>OV-EvDet: Event-Based Open-Vocabulary Object Detection</h3>
+          <p class="authors">Siqi Li, Shouan Pan, <strong>Wei Bao<sup>†</sup></strong>, Yongji Zhang, Haoning Xi, Zongze Wu<sup>†</sup>, and Yue Gao</p>
+          <p class="publication-venue">International Journal of Computer Vision, vol. 134, article 425, 2026 · Published online 10 September 2026</p>
+          <p class="publication-summary">结合超图增强视觉—语言对齐与文本感知跨模态知识蒸馏，实现开放词汇事件目标检测。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1007/s11263-026-03014-8" target="_blank" rel="noopener">Publisher</a><a href="https://github.com/lisiqi19971013/OV-EvDet" target="_blank" rel="noopener">Code</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Li2026OVEvDet,
+  title   = {OV-EvDet: Event-Based Open-Vocabulary Object Detection},
+  author  = {Li, Siqi and Pan, Shouan and Bao, Wei and Zhang, Yongji and Xi, Haoning and Wu, Zongze and Gao, Yue},
+  journal = {International Journal of Computer Vision},
+  volume  = {134},
+  pages   = {425},
+  year    = {2026},
+  doi     = {10.1007/s11263-026-03014-8}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">MedIA 2027</span><span class="publication-type">期刊</span></div>
+          <h3>Prognostic Saliency-Driven Hypergraph Neural Network for Survival Prediction via Vision Foundation Model</h3>
+          <p class="authors">Siqi Li, Hailong Shang, Jun Zhou, Mengqi Lei, Feng Zheng, Jianrong Wang, Defu Yang, <strong>Wei Bao<sup>†</sup></strong>, and Yudong Wang<sup>†</sup></p>
+          <p class="publication-venue">Medical Image Analysis, vol. 115, 104286, 2027 · Available online 31 August 2026</p>
+          <p class="publication-summary">双阶段全切片生存预测框架，结合领域自适应预训练与预后显著性引导的超图推理。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1016/j.media.2026.104286" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Li2027ProSHNet,
+  title   = {Prognostic Saliency-Driven Hypergraph Neural Network for Survival Prediction via Vision Foundation Model},
+  author  = {Li, Siqi and Shang, Hailong and Zhou, Jun and Lei, Mengqi and Zheng, Feng and Wang, Jianrong and Yang, Defu and Bao, Wei and Wang, Yudong},
+  journal = {Medical Image Analysis},
+  volume  = {115},
+  pages   = {104286},
+  year    = {2027},
+  doi     = {10.1016/j.media.2026.104286}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">TMM 2026</span><span class="publication-type">期刊</span></div>
+          <h3>M<sup>2</sup>C-EvDet: Multi-Domain Multi-Order Cross-Modal Knowledge Distillation for Event-Based Object Detection</h3>
+          <p class="authors"><strong>Wei Bao</strong>, Siqi Li<sup>†</sup>, Shouan Pan, Yi Xie, and Yue Gao</p>
+          <p class="publication-venue">IEEE Transactions on Multimedia, vol. 28, pp. 11992–12003, 2026 · Published 16 July 2026</p>
+          <p class="publication-summary">结合自适应频域解耦特征蒸馏与多阶关系蒸馏的教师—学生框架，推理阶段仅需事件流。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1109/TMM.2026.3714316" target="_blank" rel="noopener">Publisher</a><a href="https://github.com/baoweivvv/M2C-EvDet" target="_blank" rel="noopener">Code</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Bao2026M2CEvDet,
+  title   = {M2C-EvDet: Multi-Domain Multi-Order Cross-Modal Knowledge Distillation for Event-Based Object Detection},
+  author  = {Bao, Wei and Li, Siqi and Pan, Shouan and Xie, Yi and Gao, Yue},
+  journal = {IEEE Transactions on Multimedia},
+  volume  = {28},
+  pages   = {11992--12003},
+  year    = {2026},
+  doi     = {10.1109/TMM.2026.3714316}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="conference">
+          <div class="publication-topline"><span class="venue">ICME 2026</span><span class="publication-type">会议</span></div>
+          <h3>Spatial-Semantic Hypergraph Attention Learning for Survival Prediction on Whole Slide Images</h3>
+          <p class="authors">Yining Zhao, Jielong Yan, <strong>Wei Bao<sup>†</sup></strong>, and Yue Gao</p>
+          <p class="publication-venue">2026 IEEE International Conference on Multimedia and Expo · 5–9 July 2026</p>
+          <p class="publication-summary">联合空间图、语义超图与 Transformer 聚合，实现可解释的全切片生存预测。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1109/ICME66108.2026.11791738" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Zhao2026S2HGAL,
+  title     = {Spatial-Semantic Hypergraph Attention Learning for Survival Prediction on Whole Slide Images},
+  author    = {Zhao, Yining and Yan, Jielong and Bao, Wei and Gao, Yue},
+  booktitle = {2026 IEEE International Conference on Multimedia and Expo (ICME)},
+  year      = {2026},
+  doi       = {10.1109/ICME66108.2026.11791738}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="conference">
+          <div class="publication-topline"><span class="venue">ICMR 2026</span><span class="publication-type">会议</span></div>
+          <h3>HIRNet: Hypergraph-Induced Iterative Reasoning Network for Crowd Counting</h3>
+          <p class="authors">Ruihan Wang, Mengqi Lei, Siqi Li, and <strong>Wei Bao<sup>†</sup></strong></p>
+          <p class="publication-venue">International Conference on Multimedia Retrieval, pp. 958–966 · 16–19 June 2026</p>
+          <p class="publication-summary">通过双向超图推理与单调改进监督，以“预测—反馈—优化”的迭代方式提升人群计数精度。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1145/3805622.3810809" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Wang2026HIRNet,
+  title     = {HIRNet: Hypergraph-Induced Iterative Reasoning Network for Crowd Counting},
+  author    = {Wang, Ruihan and Lei, Mengqi and Li, Siqi and Bao, Wei},
+  booktitle = {Proceedings of the 2026 International Conference on Multimedia Retrieval},
+  pages     = {958--966},
+  year      = {2026},
+  doi       = {10.1145/3805622.3810809}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">PR 2026</span><span class="publication-type">期刊</span></div>
+          <h3>Event-Based Facial Expression Recognition via Large Vision-Language Models</h3>
+          <p class="authors">Siqi Li, Yongji Zhang, <strong>Wei Bao<sup>†</sup></strong>, and Yue Gao</p>
+          <p class="publication-venue">Pattern Recognition, vol. 177, 113300, 2026 · Available online 13 February 2026</p>
+          <p class="publication-summary">基于大型视觉—语言模型，利用文本条件超图建模面部动作单元的高阶关系。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1016/j.patcog.2026.113300" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Li2026EventFER,
+  title   = {Event-Based Facial Expression Recognition via Large Vision-Language Models},
+  author  = {Li, Siqi and Zhang, Yongji and Bao, Wei and Gao, Yue},
+  journal = {Pattern Recognition},
+  volume  = {177},
+  pages   = {113300},
+  year    = {2026},
+  doi     = {10.1016/j.patcog.2026.113300}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">TGRS 2025</span><span class="publication-type">期刊</span></div>
+          <h3>Dual-Dynamic Cross-Modal Interaction Network for Multimodal Remote Sensing Object Detection</h3>
+          <p class="authors"><strong>Wei Bao</strong>, Meiyu Huang, Jingjing Hu, and Xueshuang Xiang</p>
+          <p class="publication-venue">IEEE Transactions on Geoscience and Remote Sensing, vol. 63, pp. 1–13, 2025 · January 2025</p>
+          <p class="publication-summary">面向多模态遥感目标检测，通过双动态跨模态交互实现模态对齐与冗余抑制。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1109/TGRS.2025.3530085" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Bao2025DDCINet,
+  title   = {Dual-Dynamic Cross-Modal Interaction Network for Multimodal Remote Sensing Object Detection},
+  author  = {Bao, Wei and Huang, Meiyu and Hu, Jingjing and Xiang, Xueshuang},
+  journal = {IEEE Transactions on Geoscience and Remote Sensing},
+  volume  = {63},
+  pages   = {1--13},
+  year    = {2025},
+  doi     = {10.1109/TGRS.2025.3530085}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">AML 2024</span><span class="publication-type">期刊</span></div>
+          <h3>Generalization of PINNs for Elliptic Interface Problems</h3>
+          <p class="authors">Xuelian Jiang, Ziming Wang, <strong>Wei Bao</strong>, and Yingxiang Xu</p>
+          <p class="publication-venue">Applied Mathematics Letters, vol. 157, 109175, 2024 · November 2024</p>
+          <p class="publication-summary">研究物理信息神经网络求解椭圆界面问题时的泛化误差界。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1016/j.aml.2024.109175" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Jiang2024GeneralizationPINNs,
+  title   = {Generalization of PINNs for Elliptic Interface Problems},
+  author  = {Jiang, Xuelian and Wang, Ziming and Bao, Wei and Xu, Yingxiang},
+  journal = {Applied Mathematics Letters},
+  volume  = {157},
+  pages   = {109175},
+  year    = {2024},
+  doi     = {10.1016/j.aml.2024.109175}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">JSTARS 2022</span><span class="publication-type">期刊</span></div>
+          <h3>Detecting Fine-Grained Airplanes in SAR Images with Sparse Attention-Guided Pyramid and Class-Balanced Data Augmentation</h3>
+          <p class="authors"><strong>Wei Bao</strong>, Jingjing Hu, Meiyu Huang, Yao Xu, Nan Ji, and Xueshuang Xiang</p>
+          <p class="publication-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 15, pp. 8586–8599, 2022 · September 2022</p>
+          <p class="publication-summary">结合稀疏注意力金字塔与类别平衡数据增强，实现 SAR 图像细粒度飞机检测。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1109/JSTARS.2022.3208928" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Bao2022FineGrainedAirplanes,
+  title   = {Detecting Fine-Grained Airplanes in SAR Images with Sparse Attention-Guided Pyramid and Class-Balanced Data Augmentation},
+  author  = {Bao, Wei and Hu, Jingjing and Huang, Meiyu and Xu, Yao and Ji, Nan and Xiang, Xueshuang},
+  journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  volume  = {15},
+  pages   = {8586--8599},
+  year    = {2022},
+  doi     = {10.1109/JSTARS.2022.3208928}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">SpaSciTech 2021</span><span class="publication-type">期刊</span></div>
+          <h3>A Bridge Neural Network-Based Optical-SAR Image Joint Intelligent Interpretation Framework</h3>
+          <p class="authors">Meiyu Huang, Yao Xu, Lixin Qian, Weili Shi, Yaqin Zhang, <strong>Wei Bao</strong>, Nan Wang, Xuejiao Liu, and Xueshuang Xiang</p>
+          <p class="publication-venue">Space: Science &amp; Technology, vol. 2021, 9841456 · Published 12 October 2021</p>
+          <p class="publication-summary">利用桥接神经网络学习光学与 SAR 共享表征，实现跨模态遥感图像解译。</p>
+          <div class="publication-links"><a href="https://doi.org/10.34133/2021/9841456" target="_blank" rel="noopener">Publisher</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Huang2021BridgeNetwork,
+  title   = {A Bridge Neural Network-Based Optical-SAR Image Joint Intelligent Interpretation Framework},
+  author  = {Huang, Meiyu and Xu, Yao and Qian, Lixin and Shi, Weili and Zhang, Yaqin and Bao, Wei and Wang, Nan and Liu, Xuejiao and Xiang, Xueshuang},
+  journal = {Space: Science &amp; Technology},
+  volume  = {2021},
+  pages   = {9841456},
+  year    = {2021},
+  doi     = {10.34133/2021/9841456}
+}</pre></details></div>
+        </article>
+
+        <article class="publication" data-type="journal">
+          <div class="publication-topline"><span class="venue">JSTARS 2021</span><span class="publication-type">期刊</span></div>
+          <h3>Boosting Ship Detection in SAR Images with Complementary Pretraining Techniques</h3>
+          <p class="authors"><strong>Wei Bao</strong>, Meiyu Huang, Yaqin Zhang, Yao Xu, Xuejiao Liu, and Xueshuang Xiang</p>
+          <p class="publication-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 14, pp. 8941–8954, 2021 · September 2021</p>
+          <p class="publication-summary">结合光学与光学—SAR 互补预训练技术，提高 SAR 图像舰船检测性能。</p>
+          <div class="publication-links"><a href="https://doi.org/10.1109/JSTARS.2021.3109002" target="_blank" rel="noopener">Publisher</a><a href="https://arxiv.org/abs/2103.08251" target="_blank" rel="noopener">arXiv</a><details class="bibtex"><summary>BibTeX</summary><pre>@article{Bao2021BoostingShip,
+  title   = {Boosting Ship Detection in SAR Images with Complementary Pretraining Techniques},
+  author  = {Bao, Wei and Huang, Meiyu and Zhang, Yaqin and Xu, Yao and Liu, Xuejiao and Xiang, Xueshuang},
+  journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  volume  = {14},
+  pages   = {8941--8954},
+  year    = {2021},
+  doi     = {10.1109/JSTARS.2021.3109002}
+}</pre></details></div>
+        </article>
+
+      </div>
+      <p class="author-note muted">Wei Bao 加粗显示，† 表示通讯作者。</p>
+    </section>
+
+    <section class="section" id="education">
+      <h2>教育与工作经历</h2>
+      <ol class="timeline">
+        <li><time datetime="2025-07">2025.07 – 至今</time><div><h3>清华大学 · 博士后</h3><p>软件学院 · 合作导师：高跃教授</p></div></li>
+        <li><time datetime="2021-09">2021.09 – 2025.06</time><div><h3>北京理工大学 · 博士</h3><p>计算机科学与技术学院 · 导师：谭毓安教授</p></div></li>
+        <li><time datetime="2018-09">2018.09 – 2021.06</time><div><h3>北京理工大学 · 硕士</h3><p>信息与电子学院 · 通信与信息系统 · 导师：高飞教授</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section" id="grants">
+      <h2>科研项目与奖励</h2>
+      <ul class="compact-list">
+        <li><strong>国家自然科学基金青年科学基金项目</strong><span>基于超图计算的多模态动态开放场景理解技术研究 · 项目批准号：62601481 · 主持，2027–2029</span></li>
+        <li><strong>中国博士后科学基金面上项目</strong><span>基于超图计算的神经形态视觉数据生成与融合目标检测 · 项目批准号：2025M781498 · 主持，2025–2027</span></li>
+        <li><strong>IEEE ComSoc CSM 智能多媒体流媒体技术竞赛金奖</strong><span>2026 年</span></li>
+      </ul>
+    </section>
+
+    <section class="section" id="service">
+      <h2>学术服务</h2>
+      <p class="service-line"><strong>期刊审稿人</strong>TPAMI, IJCV, TMM, TGRS, PR</p>
+      <p class="service-line"><strong>会议审稿人</strong>CVPR, ICCV, ECCV, AAAI, IJCAI</p>
+      <p class="service-line"><strong>程序委员会委员</strong><a href="https://hypergraph.org.cn/" target="_blank" rel="noopener">2026 全国人工智能与机器人青年学者论坛暨首届超图计算青年研讨会</a></p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>联系方式</h2>
+      <p>欢迎就多模态感知、事件视觉与超图计算开展学术讨论与合作。</p>
+      <p>邮箱：<a href="mailto:baoweivvv@gmail.com">baoweivvv@gmail.com</a><br>GitHub：<a href="https://github.com/baoweivvv" target="_blank" rel="noopener">@baoweivvv</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span class="current-year">2026</span> 鲍威</p>
+      <p>清华大学软件学院 · 中国北京</p>
+    </div>
+  </footer>
+</body>
+</html>

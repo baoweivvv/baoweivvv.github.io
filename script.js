@@ -1,3 +1,4 @@
+const isChinese = document.documentElement.lang === 'zh-CN';
 const filterButtons = document.querySelectorAll('.filter-button');
 const publications = document.querySelectorAll('.publication');
 const publicationCount = document.querySelector('.publication-count');
@@ -14,7 +15,9 @@ filterButtons.forEach((button) => {
       if (visible) visibleCount += 1;
     });
 
-    publicationCount.textContent = `Showing ${visibleCount} publication${visibleCount === 1 ? '' : 's'}.`;
+    publicationCount.textContent = isChinese
+      ? `显示 ${visibleCount} 篇论文。`
+      : `Showing ${visibleCount} publication${visibleCount === 1 ? '' : 's'}.`;
   });
 });
 
